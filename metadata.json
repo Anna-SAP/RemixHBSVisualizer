@@ -1,0 +1,6 @@
+{
+  "name": "Remix: 🥝 HBS Visualizer",
+  "description": "A real-time Handlebars (.hbs) template visualizer with partial detection, JSON data injection, and multi-file comparison.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
